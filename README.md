@@ -60,7 +60,8 @@ F_WR = Wave Rotational Influence
 Further theoretical development and constraints are detailed in the manuscript.
 
 ---
-Conclusion
+
+## Conclusion
 
 The A-Wave Rotational Hypothesis presents a conceptual approach to exploring possible relationships between wave behaviour and rotational dynamics in physical systems.
 
@@ -73,6 +74,20 @@ Future research should focus on developing testable predictions, examining the r
 The hypothesis does not seek to replace established principles of classical mechanics or wave physics. Rather, it offers a preliminary theoretical perspective that may be examined through further mathematical and observational research.
 
 Independent scientific assessment and constructive peer review are welcomed to evaluate its assumptions, limitations, and potential scientific significance.
+
+## References
+
+1. Newton, I. (1687). Philosophiæ Naturalis Principia Mathematica. London.
+
+2. Goldstein, H., Poole, C. P., & Safko, J. L. (2002). Classical Mechanics (3rd ed.). Addison-Wesley.
+
+3. Landau, L. D., & Lifshitz, E. M. (1976). Mechanics (3rd ed.). Pergamon Press.
+
+4. Taylor, J. R. (2005). Classical Mechanics. University Science Books.
+
+5. Achenbach, J. D. (1973). Wave Propagation in Elastic Solids. North-Holland Publishing Company.
+
+6. Lalgi, D. (2026). A Wave Rotational Hypotheses. Zenodo. https://doi.org/10.5281/zenodo.186404777. 
 
 ## Repository Structure
 
