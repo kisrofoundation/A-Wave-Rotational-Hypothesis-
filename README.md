@@ -60,6 +60,19 @@ F_WR = Wave Rotational Influence
 Further theoretical development and constraints are detailed in the manuscript.
 
 ---
+Conclusion
+
+The A-Wave Rotational Hypothesis presents a conceptual approach to exploring possible relationships between wave behaviour and rotational dynamics in physical systems.
+
+This hypothesis encourages further investigation into whether wave-related processes may contribute to, interact with, or influence rotational behaviour under specific physical conditions.
+
+The proposed framework is exploratory and should not be regarded as an established physical mechanism. Its scientific evaluation requires a clearly defined mathematical model, identification of measurable physical parameters, numerical simulations, and comparison with established experimental observations.
+
+Future research should focus on developing testable predictions, examining the relationship between wave propagation and rotational motion, and determining whether any measurable effects can be distinguished from those explained by conventional physical theories.
+
+The hypothesis does not seek to replace established principles of classical mechanics or wave physics. Rather, it offers a preliminary theoretical perspective that may be examined through further mathematical and observational research.
+
+Independent scientific assessment and constructive peer review are welcomed to evaluate its assumptions, limitations, and potential scientific significance.
 
 ## Repository Structure
 
