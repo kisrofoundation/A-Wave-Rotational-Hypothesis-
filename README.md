@@ -1,79 +1,172 @@
-# A Wave Rotational Hypotheses
+## A-Wave Rotational Hypothesis
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18640477.svg)](https://doi.org/10.5281/zenodo.18640477)
+""DOI" (https://zenodo.org/badge/DOI/10.5281/zenodo.18640477.svg)" (https://doi.org/10.5281/zenodo.18640477)
 
-Preprint | Theoretical Physics | Earth–Moon Interaction Model  
+Preprint | Theoretical Physics | Rotational Wave Dynamics | Earth–Moon Interaction
 
-Version 1.0 — 05 February 2026  
+Version 1.0 — 05 February 2026
 
 ---
 
-## Support Independent Research
+## About This Research
 
-Support the scientific research and educational activities of Kisro Foundation.
+The A-Wave Rotational Hypothesis is an independent theoretical research framework exploring a possible relationship between rotational dynamics and hypothetical wave-related processes in physical systems.
 
-**Research Funding and Support:**
+The framework considers whether a rotationally structured wave phenomenon could have measurable interactions with the dynamics of celestial bodies.
 
-[Support Kisro Foundation](https://kisrofoundation.github.io/research-support-/)
-
-Your voluntary support helps encourage independent scientific research.
-
-**Kisro Foundation**  
-Dineshkumar Lalgi  
-Independent Researcher
+This work is exploratory and is presented as a hypothesis for further mathematical development, simulation, and scientific evaluation.
 
 ## Abstract
 
-The central hypotheses suggest that spiral wave like energy propagation within spacetime may influence Earth–Moon interaction. This framework explores whether rotational wave dynamics embedded in spacetime structure could contribute to large-scale gravitational and tidal modulation beyond classical static force descriptions.
+The A-Wave Rotational Hypothesis proposes an exploratory framework for investigating whether hypothetical rotational wave dynamics may contribute to physical interactions within celestial systems.
 
----
+The central concept considers spiral-like wave propagation, rotational characteristics, and possible dynamic interactions within a physical medium or field.
 
-## Research Background
+Particular attention is given to the Earth–Moon system and the question of whether additional wave-related processes could produce measurable effects beyond those adequately described by established gravitational and classical mechanical models.
 
-Classical gravitational theory models planetary interaction primarily as static mass attraction governed by inverse-square relationships.  
-This work proposes a conceptual rotational-wave extension that examines dynamic spacetime energy propagation as a possible contributing mechanism.
+The hypothesis does not claim that such an additional mechanism has been experimentally established. Its physical interpretation, mathematical consistency, and potential observational consequences remain subjects for further investigation.
 
----
+The purpose of this research is to establish a conceptual foundation for developing testable predictions and encouraging independent scientific assessment.
 
-## Conceptual Framework
+## 1. Research Background
 
-The hypothesis introduces a rotational wave component characterized by:
+Classical mechanics and gravitational theory provide established mathematical frameworks for describing the motion and interaction of celestial bodies.
 
-- Spiral-like energy propagation  
-- Dynamic spacetime modulation  
-- Rotational symmetry considerations  
-- Earth–Moon system interaction modeling  
+Wave phenomena and rotational dynamics are also well-established areas of physics, although their possible combined effects depend on the specific physical system and governing equations.
 
----
+This research explores a preliminary theoretical question:
 
-## Mathematical Representation (Conceptual Form)
+Could a hypothetical rotational wave component produce additional measurable effects in a celestial system under specific physical conditions?
 
-Proposed proportional relation:
+The proposed framework is intended to investigate this question without replacing established gravitational or mechanical explanations.
 
-F_WR ∝ Ψ_rot  
+## 2. Conceptual Framework
+
+The A-Wave Rotational Hypothesis considers the following conceptual elements:
+
+- Spiral-like wave propagation.
+- Rotational wave dynamics.
+- Possible dynamic field interactions.
+- Rotational symmetry and directional dependence.
+- Potential interactions within the Earth–Moon system.
+
+These elements represent proposed research concepts rather than experimentally confirmed physical properties.
+
+3. Preliminary Mathematical Representation
+
+A preliminary proportional relationship is proposed:
+
+## F_WR ∝ Ψ_rot
 
 Where:
 
-F_WR = Wave Rotational Influence  
-Ψ_rot = Rotational spiral energy density within spacetime  
+- F_WR = Proposed wave-related rotational influence.
+- Ψ_rot = Hypothetical rotational wave parameter or field quantity.
 
-Further theoretical development and constraints are detailed in the manuscript.
+This expression is schematic and does not yet constitute a dimensionally complete physical equation.
+
+A rigorous mathematical formulation would require:
+
+- Explicit definitions of all physical variables.
+- Appropriate SI units and dimensional consistency.
+- Governing equations and boundary conditions.
+- Identification of measurable parameters.
+- Comparison with established physical models.
+
+## 4. Research Objectives
+
+The main objectives of this hypothesis are:
+
+1. To explore possible relationships between wave propagation and rotational dynamics.
+2. To investigate the mathematical properties of spiral-like rotational wave patterns.
+3. To examine whether such a hypothetical mechanism could have measurable consequences in celestial systems.
+4. To identify possible observational or experimental methods for evaluating the proposed framework.
+5. To distinguish any potential additional effects from those already explained by established physical theories.
+
+## 5. Earth–Moon Interaction
+
+The Earth–Moon system provides a useful context for examining gravitational interaction, orbital dynamics, and tidal behaviour.
+
+The present hypothesis raises the possibility of investigating whether a rotational wave component could produce an additional measurable contribution to these processes.
+
+However, the established gravitational explanation of lunar orbital motion and tides remains the scientific baseline.
+
+Any proposed additional contribution would need to be quantitatively defined and shown to improve explanatory or predictive accuracy against observational data.
+
+## 6. Future Research and Testing
+
+Further research should concentrate on:
+
+- Mathematical development of the proposed rotational wave framework.
+- Numerical simulations under clearly specified physical assumptions.
+- Identification of measurable wave and rotational parameters.
+- Comparison with established gravitational and mechanical predictions.
+- Examination of relevant astronomical and experimental observations.
+- Independent scientific review and reproducibility.
+
+The hypothesis should be considered viable only if it produces consistent, falsifiable predictions supported by reliable evidence.
+
+## 7. Conclusion
+
+The A-Wave Rotational Hypothesis presents a preliminary conceptual approach to exploring possible connections between rotational dynamics and hypothetical wave-related interactions.
+
+It does not claim the discovery of a new fundamental force or an experimentally verified physical mechanism.
+
+Its scientific significance will depend on the development of a mathematically consistent framework, measurable predictions, and independent evaluation.
+
+The research is intended to encourage open scientific discussion and further investigation into the relationship between rotational behaviour and wave phenomena.
+
+Constructive criticism, independent assessment, and peer review are welcomed.
+
+## Keywords
+
+A-Wave; Rotational Dynamics; Wave Propagation; Spiral Wave; Theoretical Physics; Earth–Moon System; Celestial Mechanics; Hypothetical Field Interaction.
 
 ---
 
-## Conclusion
+## Research Author
 
-The A-Wave Rotational Hypothesis presents a conceptual approach to exploring possible relationships between wave behaviour and rotational dynamics in physical systems.
+Dineshkumar Lalgi
+Independent Researcher
+Kisro Foundation
 
-This hypothesis encourages further investigation into whether wave-related processes may contribute to, interact with, or influence rotational behaviour under specific physical conditions.
+Research interests include astrophysics, astronomy, cosmology, celestial mechanics, and theoretical frameworks concerning the fundamental structure of the Universe.
 
-The proposed framework is exploratory and should not be regarded as an established physical mechanism. Its scientific evaluation requires a clearly defined mathematical model, identification of measurable physical parameters, numerical simulations, and comparison with established experimental observations.
+## Research Funding and Support
 
-Future research should focus on developing testable predictions, examining the relationship between wave propagation and rotational motion, and determining whether any measurable effects can be distinguished from those explained by conventional physical theories.
+Support the independent research and educational activities of Kisro Foundation.
 
-The hypothesis does not seek to replace established principles of classical mechanics or wave physics. Rather, it offers a preliminary theoretical perspective that may be examined through further mathematical and observational research.
+"Support Kisro Foundation" (https://kisrofoundation.github.io/research-support-/)
 
-Independent scientific assessment and constructive peer review are welcomed to evaluate its assumptions, limitations, and potential scientific significance.
+Voluntary contributions help support independent research, scientific communication, and educational activities.
+
+---
+
+## DOI and Archival Record
+
+The research preprint is archived on Zenodo.
+
+DOI: https://doi.org/10.5281/zenodo.18640477
+
+"View the Zenodo Research Record" (https://zenodo.org/records/18640477)
+
+## Citation
+
+Lalgi, D. (2026). A-Wave Rotational Hypothesis. Zenodo.
+
+https://doi.org/10.5281/zenodo.18640477
+
+## BibTeX
+
+@misc{lalgi2026awave,
+  author    = {Lalgi, Dineshkumar},
+  title     = {A-Wave Rotational Hypothesis},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.18640477}
+}
+
+---
 
 ## References
 
@@ -87,58 +180,34 @@ Independent scientific assessment and constructive peer review are welcomed to e
 
 5. Achenbach, J. D. (1973). Wave Propagation in Elastic Solids. North-Holland Publishing Company.
 
-6. Lalgi, D. (2026). A Wave Rotational Hypotheses. Zenodo. https://doi.org/10.5281/zenodo.18640477. 
+---
 
 ## Repository Structure
 
-- 📄 LaTeX manuscript source  
-- 📑 Compiled PDF version  
-- 📚 CITATION.cff metadata  
-- 📜 License file  
+This repository may contain the following research materials:
+
+- Research manuscript in PDF format.
+- LaTeX manuscript source, where available.
+- README documentation.
+- CITATION.cff metadata.
+- Licence information.
+
+## Licence
+
+See the repository's LICENSE file for the applicable licensing terms.
+
+Contact
+
+Dineshkumar Lalgi
+Kisro Foundation
+Email: kisrofoundation@gmail.com
 
 ---
 
-## DOI and Archival Record
+## Scientific Disclaimer
 
-Official archived version available at:
+This manuscript presents an independent theoretical hypothesis and has not been established as a physical theory through experimental verification.
 
-https://doi.org/10.5281/zenodo.18640477
+The proposed A-Wave rotational mechanism remains hypothetical. Its mathematical foundations, physical interpretation, and measurable predictions require further development and independent scientific evaluation.
 
----
-
-## Citation
-
-If referencing this work, please cite:
-
-Lalgi, D. (2026). *A Wave Rotational Hypotheses*. Zenodo.  
-https://doi.org/10.5281/zenodo.18640477
-
-### BibTeX
-
-@misc{lalgi2026wave,
-  author       = {Lalgi, Dineshkumar},
-  title        = {A Wave Rotational Hypotheses},
-  year         = {2026},
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.18640477}
-}
-
----
-
-## License
-
-This repository is distributed under the MIT License.  
-See LICENSE file for details.
-
----
-
-## Contact
-
-Dineshkumar Lalgi  
-Email: kisrofoundation@gmail.com  
-
----
-
-## Disclaimer
-
-This manuscript is a theoretical preprint and has not yet undergone peer review.
+This work does not replace established gravitational theory, classical mechanics, or experimentally verified wave physics.
