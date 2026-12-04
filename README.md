@@ -87,7 +87,7 @@ Independent scientific assessment and constructive peer review are welcomed to e
 
 5. Achenbach, J. D. (1973). Wave Propagation in Elastic Solids. North-Holland Publishing Company.
 
-6. Lalgi, D. (2026). A Wave Rotational Hypotheses. Zenodo. https://doi.org/10.5281/zenodo.186404777. 
+6. Lalgi, D. (2026). A Wave Rotational Hypotheses. Zenodo. https://doi.org/10.5281/zenodo.18640477. 
 
 ## Repository Structure
 
